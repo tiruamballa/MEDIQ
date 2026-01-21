@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MEDIQ - Admin Login</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="admin-login.css">
+</head>
+<body>
+
+    <!-- Main container -->
+    <div class="login-container">
+
+        <h1>MEDIQ</h1>
+        <p>Admin Login</p>
+
+        <!-- Username -->
+        <input 
+            type="text" 
+            id="username" 
+            placeholder="Enter Admin Username"
+        >
+
+        <!-- Password -->
+        <input 
+            type="password" 
+            id="password" 
+            placeholder="Enter Password"
+        >
+
+        <!-- Login Button -->
+        <button onclick="loginAdmin()">Login</button>
+
+        <!-- Error Message -->
+        <p id="error-msg"></p>
+
+    </div>
+
+    <!-- Link JavaScript -->
+    <script src="admin-login.js"></script>
+
+</body>
+</html>

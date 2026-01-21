@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MEDIQ - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <h1>Welcome, Admin</h1>
+        <p>MEDIQ Control Panel</p><div class="card-container">
+
+    <div class="card">
+        <h3>➕ Add Medicine</h3>
+        <p>
+            Add new medicine details (name, dosage, cost, usage).
+            This is done only once per medicine.
+        </p>
+        <button onclick="location.href='add-medicine.html'">
+            Add Medicine
+        </button>
+    </div>
+
+    <div class="card">
+        <h3>📦 Add Stock</h3>
+        <p>
+            Add new stock for existing medicines.
+            Used when new batch arrives with new expiry.
+        </p>
+        <button onclick="location.href='add-stock.html'">
+            Add Stock
+        </button>
+    </div>
+
+    <div class="card">
+        <h3>📋 View Medicines</h3>
+        <p>
+            View all medicines and their available stock details.
+        </p>
+        <button onclick="location.href='view-medicines.html'">
+            View Medicines
+        </button>
+    </div>
+
+</div>
+</body>
+</html>

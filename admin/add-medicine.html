@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MEDIQ - Add Medicine</title>
+    <link rel="stylesheet" href="add-medicine.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>➕ Add Medicine</h1>
+    <p>Enter medicine master details (one time)</p>
+
+    <input type="text" id="medId" placeholder="Medicine ID (e.g. med0001)">
+    <input type="text" id="medName" placeholder="Medicine Name">
+    
+    <select id="medType">
+        <option value="">Select Type</option>
+        <option value="Tablet">Tablet</option>
+        <option value="Syrup">Syrup</option>
+        <option value="Powder">Powder</option>
+    </select>
+
+    <input type="text" id="purpose" placeholder="Purpose (e.g. Fever, Pain)">
+    <input type="text" id="dosage" placeholder="Dosage (e.g. 1 tablet)">
+
+    <label>Timing</label>
+    <label>Timing</label>
+<div class="checkbox-group">
+
+    <strong>🌅 Morning</strong><br>
+    <label>
+        <input type="checkbox" value="morning_before_food">
+        🌅🚫🍽️ Morning – Before Food
+    </label><br>
+    <label>
+        <input type="checkbox" value="morning_after_food">
+        🌅🍽️ Morning – After Food
+    </label><br><br>
+
+    <strong>☀️ Afternoon</strong><br>
+    <label>
+        <input type="checkbox" value="afternoon_before_food">
+        ☀️🚫🍽️ Afternoon – Before Food
+    </label><br>
+    <label>
+        <input type="checkbox" value="afternoon_after_food">
+        ☀️🍽️ Afternoon – After Food
+    </label><br><br>
+
+    <strong>🌙 Night</strong><br>
+    <label>
+        <input type="checkbox" value="night_before_food">
+        🌙🚫🍽️ Night – Before Food
+    </label><br>
+    <label>
+        <input type="checkbox" value="night_after_food">
+        🌙🍽️ Night – After Food
+    </label>
+
+</div>
+
+
+    <input type="number" id="cost" placeholder="Cost per unit">
+<p class="hint">
+    Tablet → cost per tablet | Syrup → cost per ml | Powder → cost per packet
+</p>
+
+    <input type="text" id="warnings" placeholder="Warnings (optional)">
+    <input type="text" id="image" placeholder="Image path (images/med0001.jpg)">
+
+    <button onclick="saveMedicine()">Save Medicine</button>
+
+    <p id="msg"></p>
+
+</div>
+
+<script src="add-medicine.js"></script>
+</body>
+</html>

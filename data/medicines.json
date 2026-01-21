@@ -1,0 +1,112 @@
+[
+  {
+    "id": "med0001",
+    "name": "Paracetamol",
+    "type": "Tablet",
+    "purpose": "Pain relief and fever reduction",
+    "dosage": "1 tablet",
+    "timing": ["morning_after_food", "night_after_food"],
+    "cost_per_tablet": 2,
+    "warnings": "Do not exceed prescribed dose",
+    "image": "images/med0001.jpg"
+  },
+  {
+    "id": "med0002",
+    "name": "Ibuprofen",
+    "type": "Tablet",
+    "purpose": "Pain relief and inflammation reduction",
+    "dosage": "1 tablet",
+    "timing": ["morning_after_food"],
+    "cost_per_tablet": 3,
+    "warnings": "Avoid on empty stomach",
+    "image": "images/med0002.jpg"
+  },
+  {
+    "id": "med0003",
+    "name": "Cetirizine",
+    "type": "Tablet",
+    "purpose": "Allergy relief",
+    "dosage": "1 tablet",
+    "timing": ["night_after_food"],
+    "cost_per_tablet": 2,
+    "warnings": "May cause drowsiness",
+    "image": "images/med0003.jpeg"
+  },
+  {
+    "id": "med0004",
+    "name": "Azithromycin",
+    "type": "Tablet",
+    "purpose": "Bacterial infection treatment",
+    "dosage": "1 tablet",
+    "timing": ["morning_before_food"],
+    "cost_per_tablet": 15,
+    "warnings": "Complete full course",
+    "image": "images/med0004.jpg"
+  },
+  {
+    "id": "med0005",
+    "name": "Pantoprazole",
+    "type": "Tablet",
+    "purpose": "Acidity and stomach protection",
+    "dosage": "1 tablet",
+    "timing": ["morning_before_food"],
+    "cost_per_tablet": 5,
+    "warnings": "Take before food",
+    "image": "images/med0005.jpg"
+  },
+  {
+    "id": "med0006",
+    "name": "Metformin",
+    "type": "Tablet",
+    "purpose": "Blood sugar control",
+    "dosage": "1 tablet",
+    "timing": ["morning_after_food"],
+    "cost_per_tablet": 4,
+    "warnings": "For diabetic patients only",
+    "image": "images/med0006.jpg"
+  },
+  {
+    "id": "med0007",
+    "name": "Amlodipine",
+    "type": "Tablet",
+    "purpose": "Blood pressure control",
+    "dosage": "1 tablet",
+    "timing": ["morning_after_food"],
+    "cost_per_tablet": 3,
+    "warnings": "Do not skip doses",
+    "image": "images/med0007.jpeg"
+  },
+  {
+    "id": "med0008",
+    "name": "ORS",
+    "type": "Powder",
+    "purpose": "Prevents dehydration",
+    "dosage": "1 sachet",
+    "timing": ["as_needed"],
+    "cost_per_tablet": 10,
+    "warnings": "Mix with clean water only",
+    "image": "images/med0008.jpg"
+  },
+  {
+    "id": "med0009",
+    "name": "Vitamin C",
+    "type": "Tablet",
+    "purpose": "Immunity booster",
+    "dosage": "1 tablet",
+    "timing": ["morning_after_food"],
+    "cost_per_tablet": 1,
+    "warnings": "Do not exceed daily dose",
+    "image": "images/med0009.jpg"
+  },
+  {
+    "id": "med0010",
+    "name": "Dolo 650",
+    "type": "Tablet",
+    "purpose": "Fever and body pain",
+    "dosage": "1 tablet",
+    "timing": ["morning_after_food", "night_after_food"],
+    "cost_per_tablet": 3,
+    "warnings": "Avoid alcohol",
+    "image": "images/med0010.jpg"
+  }
+]

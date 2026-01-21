@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Poppins, Arial, sans-serif;
+    background-color: #f3f4f6;
+}
+
+.verify-container {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+
+    /* Fade-in animation */
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.verify-container h1 {
+    color: #0f766e;
+    margin-bottom: 5px;
+}
+
+.verify-container p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.verify-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.verify-container input:focus {
+    border-color: #0f766e;
+    outline: none;
+    box-shadow: 0 0 5px rgba(15, 118, 110, 0.4);
+}
+
+.verify-container button {
+    width: 95%;
+    padding: 10px;
+    background-color: #0f766e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+.verify-container button:active {
+    transform: scale(0.97);
+}
+
+#error-msg {
+    color: red;
+    margin-top: 10px;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Shake animation */
+.shake {
+    animation: boxShake 0.4s;
+}
+
+@keyframes boxShake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-8px); }
+    50% { transform: translateX(8px); }
+    75% { transform: translateX(-8px); }
+    100% { transform: translateX(0); }
+}
