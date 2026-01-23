@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MEDIQ - Add Stock</title>
+    <link rel="stylesheet" href="add-stock.css">
+</head>
+<body>
+
+<div class="container">
+    <form id="stockform">
+
+    <h1>📦 Add Stock</h1>
+    <p>Add new stock for existing medicine</p>
+
+    <!-- Medicine selection -->
+    <select id="medicineSelect">
+        <option value="">Select Medicine</option>
+    </select>
+
+    <!-- Expiry date -->
+    <input type="date" id="expiry">
+
+    <!-- Quantity -->
+    <input type="number" id="quantity" placeholder="Enter quantity">
+
+<button type="button" onclick="saveStock()">Save & Add Stock </button>
+<br>
+
+</br>
+<button type="button" onclick="location.href='admin-dashboard.html'">
+    Back to Dashboard
+</button>
+
+
+    <p id="msg"></p>
+</form>
+</div>
+
+<script src="add-stock.js"></script>
+</body>
+</html>

@@ -8,6 +8,7 @@
 <body>
 
 <div class="container">
+    <form id="medicineform">
 
     <h1>➕ Add Medicine</h1>
     <p>Enter medicine master details (one time)</p>
@@ -69,11 +70,16 @@
 
     <input type="text" id="warnings" placeholder="Warnings (optional)">
     <input type="text" id="image" placeholder="Image path (images/med0001.jpg)">
+<button type="button" onclick="saveMedicine()">Save & Add Another</button>
+<br>
+</br>
+<button type="button" onclick="location.href='admin-dashboard.html'">
+    Back to Dashboard
+</button>
 
-    <button onclick="saveMedicine()">Save Medicine</button>
 
     <p id="msg"></p>
-
+</form>
 </div>
 
 <script src="add-medicine.js"></script>

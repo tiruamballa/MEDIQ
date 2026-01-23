@@ -53,7 +53,7 @@ function saveMedicine() {
     medicines.push(medicine);
     localStorage.setItem("medicines", JSON.stringify(medicines));
 
-    msg.innerText = "✅ Medicine added successfully";
+    msg.innerText = "✅ Medicine saved.Add another medines below.";
     msg.style.color = "green";
 
     // Reset form
